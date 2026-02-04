@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&display=swap');
+
+.hero-section {
+  padding: 0;
+  width: 100%;
+  margin: 0;
+  overflow-x: hidden;
+  background-color: #17191C;
+}
+
+.greeting-container {
+  width: 100%;
+  height: auto;
+  padding: 1rem 2rem;
+  padding-top: 1rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.about-container {
+  width: 100%;
+  height: auto;
+  padding-top: 0rem;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.skills-container {
+  width: 100%;
+  height: auto;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}

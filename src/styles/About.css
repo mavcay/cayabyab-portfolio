@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&display=swap');
+
+.about-section {
+  font-family: 'Fira Code', monospace;
+  text-align: justify;
+}
+
+.about-header {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.about-prefix {
+  color: #C46797;
+  margin-right: 0.5rem;
+  font-weight: 700;
+}
+
+.about-label {
+  color: #7BDC58;
+  font-weight: 500;
+}
+
+.about-content {
+  border-left: 3px solid #C46797;
+  padding-left: 1.5rem;
+  color: #A0A0A0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  max-width: 700px;
+}
+
+.about-content p {
+  margin: 0;
+  font-weight: 400;
+}

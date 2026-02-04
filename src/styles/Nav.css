@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&display=swap');
+
+/* Navigation Bar */
+.navbar {
+  padding: 1rem 0;
+  background-color: #17191C;
+  width: 100%;
+}
+
+/* Div for Nav */
+.nav-container {
+  width: 100%;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.nav-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  height: 50px;
+  display: flex;
+  align-items: center;
+}
+
+/* Nav Menu UL */
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+/* Nav Menu Items */
+.nav-item {
+  display: inline;
+  font-family: 'Fira Code', monospace;
+}
+
+/* Nav 1 Link */
+.nav-link-1 {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  font-family: 'Fira Code', monospace;
+  transition: color 0.3s ease;
+}
+
+/* Nav 2 Link */
+.nav-link-2 {
+  text-decoration: none;
+  color: #C46797;
+  font-weight: 500;
+  font-family: 'Fira Code', monospace;
+  transition: color 0.3s ease;
+}
+
+/* Nav 3 Link */
+.nav-link-3 {
+  text-decoration: none;
+  color: #7BDC58;
+  font-weight: 500;
+  font-family: 'Fira Code', monospace;
+  transition: color 0.3s ease;
+}
+
+/* Nav 4 Link */
+.nav-link-4 {
+  text-decoration: none;
+  color: #D4D971;
+  font-weight: 500;
+  font-family: 'Fira Code', monospace;
+  transition: color 0.3s ease;
+}
+
+
+.nav-link:hover {
+  color: #0066cc;
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .nav-menu {
+    gap: 1rem;
+  }
+}
